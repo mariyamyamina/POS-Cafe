@@ -1,0 +1,81 @@
+
+.auth-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background: gray;
+}
+
+/* LEFT PANEL */
+
+.auth-left {
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* RIGHT PANEL */
+
+.auth-right {
+    width: 50%;
+    height: 100vh;
+    
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding: clamp(1rem, 2vh, 2rem);
+
+    scrollbar-width: none;
+}
+
+/* Hide scrollbar */
+.auth-right::-webkit-scrollbar {
+    display: none;
+}
+
+/* FORM WRAPPER */
+
+.auth-form-wrapper {
+    width: 100%;
+    max-width: 26rem;
+
+    display: flex;
+    flex-direction: column;
+
+    margin: auto 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .auth-left {
+        display: none;
+    }
+
+    .auth-right {
+        width: 100%;
+        padding: 1.5rem;
+    }
+
+    .auth-form-wrapper {
+        max-width: 28rem;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 640px) {
+    .auth-right {
+        padding: 1rem;
+    }
+
+    .auth-form-wrapper {
+        max-width: 100%;
+    }
+}
+

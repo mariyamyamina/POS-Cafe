@@ -1,0 +1,18 @@
+export const ROUTES = {
+  login: '/login',
+  register: '/register',
+  dashboard: '/dashboard',
+  billing: '/billing',
+  // orders: '/orders',
+  // products: '/products',
+  inventory: '/inventory',
+  item_request: '/item_request',
+  item_request_add: '/item_request/add',
+  item_request_edit: '/item_request/edit/:id',
+  // customers: '/customers',
+  // suppliers: '/suppliers',
+  reports: '/reports',
+  // expenses: '/expenses',
+  users: '/users',
+  settings: '/settings',
+}
